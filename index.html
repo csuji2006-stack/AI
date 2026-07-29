@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Email Spam Detection</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+rel="stylesheet">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1><i class="fa-solid fa-shield-halved"></i> AI Email Spam Detection</h1>
+
+<p class="subtitle">
+Detect whether an email is Spam or Safe using Artificial Intelligence.
+</p>
+
+<div class="card">
+
+<label>Email Subject</label>
+
+<input
+type="text"
+id="subject"
+placeholder="Enter Email Subject">
+
+<label>Email Message</label>
+
+<textarea
+id="message"
+rows="10"
+placeholder="Paste Email Content Here..."></textarea>
+
+<button onclick="checkSpam()">
+<i class="fa-solid fa-magnifying-glass"></i>
+Check Email
+</button>
+
+</div>
+
+<div id="loading" class="loading">
+<div class="loader"></div>
+<p>Analyzing Email...</p>
+</div>
+
+<div id="result" class="result">
+
+<h2 id="prediction"></h2>
+
+<p id="confidence"></p>
+
+<div class="progress">
+
+<div id="bar"></div>
+
+</div>
+
+</div>
+
+</div>
+
+<script src="config.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
